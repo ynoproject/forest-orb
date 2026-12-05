@@ -114,6 +114,9 @@ const allGameUiThemes = {
     'Kon_sys_7',
     'Trombone_Renegade_Sys_Flower',
     'Trombone_Renegade_Sys_Heaven',
+    'momp_sys',
+    'momp_sys2',
+    'onei_sys_1',
 
     'system_E_eye',
     'System_kuraud',
