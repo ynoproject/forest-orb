@@ -67,10 +67,10 @@
       "hostedWithPermission": "Mit der Erlaubnis der Yume 2kki Entwickler gehostet"
     },
     "disclaimer": {
-      "pendingApproval": "Pending approval from developer/publisher",
-      "hostedWithPermission": "Mit der Erlaubnis der Entwickler gehostet",
-      "originalCreation": "Originales Projekt der YNOproject Community",
-      "gameEndDate": "Available to play on YNOproject until {{date}}"
+      "pendingApproval": "Erlaubnis von Entwickler/Veröffentlicher ausstehend.",
+      "hostedWithPermission": "Mit der Erlaubnis der Entwickler gehostet.",
+      "originalCreation": "Originales Projekt der YNOproject Community.",
+      "gameEndDate": "Verfügbar auf YNOproject bis {{date}}."
     },
     "modal": {
       "common": {
@@ -133,52 +133,52 @@
             }
           },
           "saveReminder": {
-            "label": "Speicher Erinnerung",
+            "label": "Speicher-Erinnerung",
             "interval": {
               "minutes": "{{interval}} Minuten",
               "never": "Nie"
             }
           },
-          "soundVolume": "Sound Lautstärke",
+          "soundVolume": "Soundlautstärke",
           "musicVolume": "Musiklautstärke",
-          "togglePlayerSounds": "Spielerlautstärke",
+          "togglePlayerSounds": "Spielergeräusche",
           "toggleEnableBadgeHints": {
-            "label": "Badge Hints",
-            "helpText": "Badge hints become available once you have unlocked the 'Badge Collector Amulet EX' badge. When enabled, an icon will appear in the top right when you enter a location with at least one badge you haven't unlocked."
+            "label": "Abzeichentipps",
+            "helpText": "Abzeichentipps können aktiviert werden, wenn das 'Badge Collector Amulet EX' Abzeichen freigeschaltet wurde. Wenn sie eingeschaltet sind, wird ein Symbol oben rechts auftauchen, wenn du an einen Ort kommst, wo du mindestens ein Abzeichen noch nicht freigeschaltet hast."
           },
-          "togglePlayBadgeHintSound": "Play Badge Hint Sound",
+          "togglePlayBadgeHintSound": "Abzeichentippgeräusch spielen",
           "toggleEnableExplorer": {
             "label": "Yume 2kki Navigator",
-            "helpText": "Der Yume 2kki Navigator ist eine Integration des Yume 2kki Explorers, welche es Dir erlaubt Verbindungen deines Standortes auf einem Blick zu haben. Dieses Feature kann drastisch dein Spielerlebniss beeinflussen und es wird empfohlen das Spiel vorerst blind zu erkunden. Du musst angemeldet sein um den Yume 2kki Navigator zu benutzen."
+            "helpText": "Der Yume 2kki Navigator ist eine Integration des Yume 2kki Explorers, welche es dir erlaubt Verbindungen deines Standortes auf einem Blick zu haben. Dieses Feature kann drastisch dein Spielerlebniss beeinflussen und es wird empfohlen das Spiel vorerst blind zu erkunden. Du musst angemeldet sein um den Yume 2kki Navigator zu benutzen."
           },
           "toggleImmersionMode": {
             "label": "Immersionsmodus",
-            "helpText": "Deaktiviert Spielerzahlen, globalen Chat und Karten um Dir ein immersives Erlebnis zu bereiten."
+            "helpText": "Deaktiviert Spielerzahlen, globalen Chat und Karten um dir ein immersives Erlebnis zu bereiten."
           },
           "timeTrialinfo": {
-            "label": "Zeitkampf"
+            "label": "Zeitrennen"
           },
           "toggleMobileControls": "Touch Screen Steuerung anzeigen",
           "mobileControlsType": {
             "label": "Touch Screen Steuerungstyp",
             "default": "D-Pad",
-            "joystick": "Floating Joystick",
-            "dpad": "Floating D-Pad"
+            "joystick": "Schwebender Joystick",
+            "dpad": "Schwebendes D-Pad"
           },
           "toggleLocationDisplay": "Standortanzeige",
-          "toggleRankings": "Ränge",
+          "toggleRankings": "Ranglisten",
           "togglePreloads": {
             "label": "Vorladen",
             "helpText": "Lade oft benutzte Spielelemente vor um sicherzustellen, dass diese bei Bedarf verfügbar sind; benötigt ein neu laden der Seite"
           },
           "toggleQuestionablePreloads": "PC Hintergründe vorladen",
           "toggleSchedules": "Events",
-          "unicodeFont": "Alternate Font",
+          "unicodeFont": "Alternative Schriftart",
           "toggleSingleplayerMode": {
-            "label": "Singleplayer Mode",
-            "helpText": "Turns Private Mode into Singleplayer Mode, hiding all friends and party members from view. Perfect if you want to explore entirely by yourself."
+            "label": "Singleplayer-Modus",
+            "helpText": "Der Privatmodus wird in den Singleplayer-Modus umgewandelt, was alle Freunde und Gruppenmitglieder versteckt. Die perfekte Option, wenn man ganz alleine erkunden möchte."
           },
-          "toggleHideUnnamedPlayers": "Hide Unnamed Players"
+          "toggleHideUnnamedPlayers": "Unbenannte Spieler verstecken"
         },
         "blocklist": "Blockliste",
         "chatSettings": "Chat",
@@ -193,14 +193,14 @@
         "empty": "Deine Blockliste ist momentan leer"
       },
       "chatSettings": {
-        "title": "Chat Einstellungen",
+        "title": "Chat-Einstellungen",
         "fields": {
           "toggleGameChat": {
             "label": "In-Game Chat Overlay",
             "global": "Globaler Chat Overlay",
             "party": "Gruppen Chat Overlay"
           },
-          "toggleTabToChat": "Tab zum chatten benutzen",
+          "toggleTabToChat": "Tab zum Chatten benutzen",
           "togglePlayMentionSound": "Erwähnungssound abspielen",
           "chatHistoryLimit": {
             "values": {
@@ -215,19 +215,19 @@
             }
           },
           "mapChatHistoryLimit": {
-            "label": "Karten Chat Verlaufslimit"
+            "label": "Kartenchat-Verlaufslimit"
           },
           "globalChatHistoryLimit": {
-            "label": "Globaler Chat Verlaufslimit"
+            "label": "Globalchat-Verlaufslimit"
           },
           "partyChatHistoryLimit": {
-            "label": "Gruppenchat Verlaufslimit"
+            "label": "Gruppenchat-Verlaufslimit"
           },
           "blurScreenshotEmbeds": "Alle Screenshots verwischen"
         }
       },
       "screenshotSettings": {
-        "title": "Screenshot Einstellungen",
+        "title": "Screenshot-Einstellungen",
         "fields": {
           "autoDownloadScreenshots": "Automatisch Screenshots downloaden",
           "screenshotResolution": {
@@ -273,7 +273,7 @@
           "players": {
             "label": "Spieler",
             "fields": {
-              "playerBlocked": "Spieler blocked",
+              "playerBlocked": "Spieler blockiert",
               "playerUnblocked": "Spieler unblocked"
             }
           },
@@ -298,8 +298,8 @@
               "join": "Gruppe beigetreten",
               "leave": "Gruppe verlassen",
               "remove": "Entfernt von der Gruppe",
-              "disband": "Disbanded Party",
-              "playerJoin": "Spieler hat die Gruppe beigetreten",
+              "disband": "Gruppe aufgelöst",
+              "playerJoin": "Spieler ist der Gruppe beigetreten",
               "playerLeave": "Spieler hat die Gruppe verlassen",
               "playerOnline": "Gruppenmitglieder Online",
               "playerOffline": "Gruppenmitglieder Offline",
@@ -323,9 +323,9 @@
             }
           },
           "timeTrials": {
-            "label": "Time Trials",
+            "label": "Zeitrennen",
             "fields": {
-              "goalReached": "Goal Reached"
+              "goalReached": "Ziel erreicht"
             }
           },
           "screenshots": {
@@ -343,7 +343,7 @@
               "saveDownloaded": "Save heruntergeladen",
               "saveUpToDate": "Save auf neustem Stand",
               "saveCleared": "Save gelöscht",
-              "saveReminder": "Save Erinnerung"
+              "saveReminder": "Save-Erinnerung"
             }
           },
           "schedules": {
@@ -355,16 +355,16 @@
         }
       },
       "cacheSettings": {
-        "title": "Cache Einstellungen",
+        "title": "Cache-Einstellungen",
         "clear": "Leeren",
         "fields": {
-          "locationCache": "Orte Cache",
-          "mapCache": "Karten Cache",
-          "locationColorCache": "Standortsfarben Cache"
+          "locationCache": "Ort-Cache",
+          "mapCache": "Karten-Cache",
+          "locationColorCache": "Standortsfarben-Cache"
         }
       },
       "accountSettings": {
-        "title": "Account Einstellungen",
+        "title": "Account-Einstellungen",
         "fields": {
           "badge": "Abzeichen",
           "changePassword": "Passwort ändern",
@@ -397,22 +397,22 @@
             "label": "Sortieren nach:&nbsp;",
             "values": {
               "default": "Standard",
-              "reverse": "Reversed"
+              "reverse": "Umgekehrt"
             }
           },
           "search": {
             "label": "Suchen nach:&nbsp;",
             "name": "Name:",
             "location": "Ort:",
-            "artist": "Artist:",
+            "artist": "Künstler:",
             "contents": "Text:"
           }
         }
       },
       "badgeGallery": {
         "title": "Abzeichensgalerie",
-        "badgeGalleryRowProgress": "Nächstes Reihen Upgrade (AP)",
-        "badgeGalleryColProgress": "Nächstes Spalten Upgrade (Abzeichen)",
+        "badgeGalleryRowProgress": "Nächstes Reihen-Upgrade (AP)",
+        "badgeGalleryColProgress": "Nächstes Spalten-Upgrade (Abzeichen)",
         "removeMode": {
           "activate": "Abzeichen entfernen",
           "deactivate": "Fertig"
@@ -420,29 +420,29 @@
         "manageBadgePreset": "Abzeichen verwalten"
       },
       "badgePreset": {
-        "title": "Abzeichen Presets verwalten",
+        "title": "Abzeichen-Presets verwalten",
         "selectPreset": "Presets auswählen",
         "presetName": "Preset {{index}}",
-        "export": "Export",
-        "import": "Import",
+        "export": "Exportieren",
+        "import": "Importieren",
         "io": {
-          "exportSuccess": "Badge preset exported successfully.",
-          "importSuccess": "Badge preset imported successfully.",
-          "empty": "This preset is empty.",
-          "invalidFile": "Invalid preset file.",
-          "exportFailed": "Export failed.",
-          "importFailed": "Import failed."
+          "exportSuccess": "Abzeichen-Preset erfolgreich exportiert.",
+          "importSuccess": "Abzeichen-Preset erfolgreich importiert.",
+          "empty": "Dieses Preset ist leer.",
+          "invalidFile": "Ungültige Preset-Datei.",
+          "exportFailed": "Exportieren fehlgeschlagen.",
+          "importFailed": "Importieren fehlgeschlagen."
         }
       },
       "save": {
         "title": "Save verwalten",
         "reload": "Änderungen speichern und neu laden",
         "info": "Beim importieren von Spielständen, falls du das letzte Mal eine Übersetzung auf RPG_RT benutzt hast, wird das Spiel Fehler anzeigen bis du wieder mit EasyRPG ohne aktive Übersetzung, speicherst.",
-        "manageOther": "Manage Different Game&hellip;"
+        "manageOther": "Manage other Game&hellip;"
       },
       "uiTheme": {
         "title": "UI Stil",
-        "auto": "AUTO"
+        "auto": "Automatisch"
       },
       "createParty": {
         "title": {
@@ -454,7 +454,7 @@
           "description": "Beschreibung",
           "public": "Öffentlich",
           "password": "Passwort",
-          "theme": "Theme"
+          "theme": "Stil"
         },
         "showPassword": "Passwort anzeigen",
         "hidePassword": "Passwort ausblenden",
@@ -486,17 +486,17 @@
       "screenshot": {
         "title": "Dein Screenshot",
         "download": "Download",
-        "save": "In meinen Screenshots sichern",
-        "share": "Im Chat sharen"
+        "save": "In meinen Screenshots speichern",
+        "share": "Im Chat teilen"
       },
       "myScreenshots": {
         "title": "Meine Screenshots",
         "screenshotSlotProgress": "Nächstes Slot Upgrade (AP)",
-        "empty": "Du hast noch keine Screenshots gesichert."
+        "empty": "Du hast noch keine Screenshots gespeichert."
       },
       "communityScreenshots": {
         "title": "Community Screenshots",
-        "scrollToRefresh": "Nach oben scrollen um zu refreshen",
+        "scrollToRefresh": "Nach oben scrollen um zu aktualisieren",
         "fields": {
           "game": {
             "label": "Spiel:&nbsp;",
@@ -524,7 +524,7 @@
       "schedule": {
         "title": "Events",
         "ongoing": "Laufende Events",
-        "party": "Gruppen Events",
+        "party": "Gruppenevents",
         "future": "Anstehende Events",
         "official": "Offizielle Events",
         "noResults": "Es gibt keine anstehende Events.",
@@ -539,7 +539,7 @@
           "description": "Beschreibung",
           "datetime": "Eventdatum and Uhrzeit",
           "recurring": "Wiederkehrendes Event",
-          "theme": "Theme",
+          "theme": "Stil",
           "interval": {
             "title": "Interval",
             "days": "Tage",
@@ -568,7 +568,7 @@
             "1": "Beleidigungen oder gewaltsame Formulierungen",
             "2": "Missbrauch, Belästigung, Stalking",
             "3": "Unangemessener Name",
-            "4": "Ban ausgewichen",
+            "4": "Bann ausgewichen",
             "5": "Cheaten, benutzen von Exploits",
             "6": "Minderjähriger Spieler",
             "7": "Spam",
@@ -577,7 +577,7 @@
             "other": "Sonstiges (begründen)"
           }
         },
-        "subtitle": "Please create reports responsibly. Repeated frivolous reports will be penalized."
+        "subtitle": "Bitte melde mit Verantwortung. Wiederholtes Melden führt zu Konsequenzen."
       },
       "rules": {
         "title": "Regeln",
@@ -586,13 +586,13 @@
         "rule3": "Keine Politik.",
         "rule4": "Keine beleidigende Ausdrücke.",
         "rule5": "Kein cheaten jeglicher Art.",
-        "rule6": "Refrain from spamming or monopolizing chat for yourselves or your own groups, particularly in global.",
-        "closingRule": "Sollte es Probleme geben, kontaktiere die Moderatoren."
+        "rule6": "Kein Spamming oder Monopolisierung des Chats für dich selbst oder Andere, besonders im Globalen Chat.",
+        "closingRule": "Sollte es Probleme geben, kontaktiere die Admins."
       },
       "warnings": {
-        "title": "Warnings",
-        "subtitle": "Some games may contain the following content. Viewer discretion is advised.",
-        "warning1": "Flashing light sequences or patterns that may affect photosensitive viewers.",
+        "title": "Warnungen",
+        "subtitle": "Manche Spiele enthalten folgenden Inhalt. Spielern wird zu Vorsicht geraten.",
+        "warning1": "Photosensitive Spieler könnten von blinkenden oder hellen Lichtern leiden.",
         "warning2": "References to self-harm or suicide.",
         "warning3": "Disturbing imagery.",
         "warning4": "Depictions of drug use."
