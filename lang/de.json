@@ -925,11 +925,11 @@
         "easySettingsMenu": "Wenn du auf einem PC spielst, kannst du F1 während dem Spiel drücken um die Einstellungen zu öffnen. Hier kannst du deine Steuerung und andere Einstellungen ändern.",
         "floatingControls": "Wenn du mobil spielst und dir die Standardsteuerung nicht gefällt, probier die schwebenden Steuerungstypen in den Einstellungen.",
         "recentBadges": "Aus Versehen eine Abzeichensbenachrichtigung verworfen? Du kannst freigeschaltete Abzeichen der jetzigen Session ansehen, indem du nach 'Zuletzt Freigeschaltet' bei den Abzeichen sortierst.",
-        "desktopHotkeys": "Wenn du auf einem PC spielst kannst du mit ALT+Enter in den Vollbildmodus gehen, mit F7 Screenshits machen und mit T die in-game Chateingabe öffnen.",
+        "desktopHotkeys": "Wenn du auf einem PC spielst kannst du mit ALT+Enter in den Vollbildmodus gehen, mit F7 Screenshots machen und mit T die in-game Chateingabe öffnen.",
         "badgeControls": "In der Abzeichengalerie, kannst du Abzeichen organisieren, oder mehrere Abzeichen auf einmal entfernen im Entfernungsmodus.",
         "cacheSettings": "Probleme einen Ort komplett zu erkunden oder veraltete Karten? Im Cache Menü kannst du relevante Caches leeren und die neusten Daten runterladen.",
         "openSource": "YNOproject ist ein Open-Source-Projekt und das Repository ist unter https://github.com/ynoproject/ aufzufinden",
-        "useYnoEmoji": "wenn du einen Doppelpunkt (:) in das Chat-Feld eingibst, wird eine YNO Emoji-Palette erscheinen. Von da kannst du auf einen Emoji klicken um ihn in das Chat-Feld im Format :emojiName: einzugeben."
+        "useYnoEmoji": "Wenn du einen Doppelpunkt (:) in das Chat-Feld eingibst, wird eine YNO Emoji-Palette erscheinen. Von da kannst du auf einen Emoji klicken um ihn in das Chat-Feld im Format :emojiName: einzugeben."
       }
     },
     "save": {
