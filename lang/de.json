@@ -27,7 +27,7 @@
       }
     },
     "chatbox": {
-      "location": "Ort:&nbsp;",
+      "location": "Standort:&nbsp;",
       "nextLocation": "Nächster Ort:&nbsp;",
       "immersionMode": "Immersionsmodus",
       "reconnect": "Verbindung wiederherstellen",
@@ -382,7 +382,7 @@
       },
       "badges": {
         "title": "Abzeichen",
-        "manageBadgeGallery": "Abzeichensgalerie",
+        "manageBadgeGallery": "Abzeichengalerie",
         "fields": {
           "unlockStatus": {
             "label": "Status:&nbsp;",
@@ -410,7 +410,7 @@
         }
       },
       "badgeGallery": {
-        "title": "Abzeichensgalerie",
+        "title": "Abzeichengalerie",
         "badgeGalleryRowProgress": "Nächstes Reihen-Upgrade (AP)",
         "badgeGalleryColProgress": "Nächstes Spalten-Upgrade (Abzeichen)",
         "removeMode": {
@@ -593,9 +593,9 @@
         "title": "Warnungen",
         "subtitle": "Manche Spiele enthalten folgenden Inhalt. Spielern wird zu Vorsicht geraten.",
         "warning1": "Photosensitive Spieler könnten von blinkenden oder hellen Lichtern leiden.",
-        "warning2": "References to self-harm or suicide.",
-        "warning3": "Disturbing imagery.",
-        "warning4": "Depictions of drug use."
+        "warning2": "Anspielungen auf Selbstverletzung und Selbstmord.",
+        "warning3": "Verstörende Bilder.",
+        "warning4": "Darstellung von Drogenkonsum."
       },
       "explorerUndiscoveredLocations": {
         "title": "Unentdeckte Orte",
@@ -606,49 +606,49 @@
         "fields": {
           "visited": {
             "values": {
-              "all": "All",
-              "visited": "Visited",
-              "unvisited": "Unvisited"
+              "all": "Alle",
+              "visited": "Besucht",
+              "unvisited": "Noch nicht besucht"
             }
           },
           "sortOrder": {
             "values": {
-              "newest": "Newest",
-              "oldest": "Oldest",
-              "shallowest": "Shallowest",
-              "deepest": "Deepest",
-              "alpha": "Alphabetical",
-              "players": "Player Count"
+              "newest": "Neuste",
+              "oldest": "Älteste",
+              "shallowest": "Seichteste",
+              "deepest": "Tiefste",
+              "alpha": "Alphabetisch",
+              "players": "Spieleranzahl"
             }
           }
         }
       },
       "chatAgeWarning": {
-        "1": "Game chat is reserved for players of ages 16 and older.",
-        "2": "By participating in the chat, you confirm that you are 16 or older.",
-        "3": "Players found to be in violation of this rule are subject to moderation actions, up to and including permanent bans from multiplayer interactions.",
-        "title": "Before you chat...",
-        "ok": "Confirm",
-        "cancel": "Do not participate in chat"
+        "1": "Der Spielchat ist reserviert für Spieler im Alter von 16 oder mehr.",
+        "2": "Bei der Teilnahme im Chat bestätigst du, dass du älter als einschließlich 16 bist.",
+        "3": "Spieler die diese Regel nicht befolgen werden nötige Maßnahmen erfahren, bis zu einen permanenten Bann der Interaktion mit anderen Spielern.",
+        "title": "Bevor du chattest...",
+        "ok": "Bestätigen",
+        "cancel": "Nicht am Chatten teilnehmen"
       }
     },
     "tooltips": {
-      "togglePrivateMode": "Privatmodus togglen",
+      "togglePrivateMode": "Privatmodus einschalten",
       "save": "Save verwalten",
       "uiTheme": "UI Stil",
       "toggleChat": "Chat an/aus",
-      "toggleExplorer": "Yume 2kki Navigator togglen",
+      "toggleExplorer": "Yume 2kki Navigator einschalten",
       "screenshot": "Screenshot machen",
       "myScreenshots": "Meine Screenshots",
       "settings": "Einstellungen",
       "toggleMute": "Mute togglen",
       "toggleHideLocation": "Standortübermittlung togglen",
-      "toggleGlobalMessage": "Globaler Chat Nachrichten",
+      "toggleGlobalMessage": "Global-Chat Nachrichten",
       "chat": {
         "toggleNextLocation": "Nächsten Expeditionsstandort anzeigen/ausblenden",
         "toggleGlobalMessageLocations": "Chatnachrichten Ort anzeigen/ausblenden",
-        "toggleMessageTimestamps": "Chatnachrichten Zeitstempel anzeigen/ausblenden",
-        "filterMentions": "Show Mentions Only",
+        "toggleMessageTimestamps": "Chatnachrichten Zeitpunkt anzeigen/ausblenden",
+        "filterMentions": "Nur Erwähnungen anzeigen",
         "clearChat": "Chat leeren"
       },
       "parties": {
@@ -656,21 +656,21 @@
         "disbandParty": "Gruppe löschen"
       },
       "events": "Expeditionen",
-      "badges": "Badges",
+      "badges": "Abzeichen",
       "locations": "Orte",
       "communityScreenshots": "Community Screenshots",
-      "rankings": "Rankings",
+      "rankings": "Ranglisten",
       "schedules": "Events",
       "nexus": "Zum Nexus zurückkehren",
       "explorerUndiscoveredLocations": "Unentdeckte Orte anzeigen",
-      "timeTrial": "Um den Zeitkampf Modus zu aktiveren, halte Shift und die rechte Pfeiltaste beim starten eines neuen Spieles, bevor etwas auf dem Bildschirm aufkommt.",
+      "timeTrial": "Um den Zeitrennen-Modus zu aktiveren, halte Shift und die rechte Pfeiltaste beim starten eines neuen Spieles, bevor etwas auf dem Bildschirm aufkommt.",
       "mobileControlsType": "Alternativen zu dem standard D-Pad-Steuerungstyp.<br>Floating-Steuerungstypen sind nur im mobilen Vollbildmodus verfügbar."
     },
     "placeholders": {
       "scheduleDescription": "Markdown Syntax ist akzeptiert, benutze {\\{l:Welt,optionaler Linkname}} um einen Link auf yume.wiki einzufügen."
     },
     "reviewRules": "Regeln nochmal anzeigen",
-    "reviewWarnings": "Review Warnings"
+    "reviewWarnings": "Warnungen nochmal anzeigen"
   },
   "messages": {
     "games": {
@@ -705,11 +705,11 @@
     "leavePage": "Willst du wirklich die Seite verlassen? Nicht gespeicherte Fortschritte gehen verloren.",
     "logout": "Bist du dir sicher, dass du dich abmelden willst?",
     "loadingInstruct": ". <br /> <br /> Sieht so aus als ob die Seite schon für eine weile lädt; sollte das Problem nicht verschwinden, kann es sein das du STRG+F5 drücken musst um den Browser-Cache (aber nicht Cookies!) zu leeren. Du kannst die Konsole auf Fehler mit F12 prüfen.",
-    "requestNotifications": "Benachrichtigungen für gefollowte Events- und Expeditions-Refreshes?",
+    "requestNotifications": "Benachrichtigungen für gefolgte Events- und Expeditions-Refreshes?",
     "connStatus": {
       "0": "Verbindung unterbrochen",
       "1": "Verbunden",
-      "2": "Connecting...",
+      "2": "Verbindet...",
       "3": "Privat",
       "4": "Singleplayer"
     },
@@ -728,7 +728,7 @@
         },
         "days": {
           "singular": "{VALUE} Tag",
-          "plural": "{VALUE} Tage"
+          "plural": "{VALUE} Tagen"
         }
       }
     },
@@ -772,7 +772,7 @@
     },
     "playerList": {
       "unnamed": "Unbenannter Spieler",
-      "muted": "Gemuted",
+      "muted": "Stumm",
       "actions": {
         "approveFriend": "Freundschaftsanfrage annehmen",
         "rejectFriend": "Freundschaftsanfrage ablehnen",
@@ -822,9 +822,9 @@
           "success": "{PLAYER} wurde ungebannt."
         },
         "mute": {
-          "label": "{PLAYER} muten",
-          "confirm": "Willst du wirklich {PLAYER} muten?",
-          "success": "{PLAYER} wurde gemuted."
+          "label": "{PLAYER} stummschalten",
+          "confirm": "Willst du wirklich {PLAYER} stummschalten?",
+          "success": "{PLAYER} wurde stummgeschaltet."
         },
         "unmute": {
           "label": "{PLAYER} unmuten",
@@ -844,14 +844,14 @@
           "fail": "Kein Abzeichen mit dieser ID gefunden."
         },
         "tempban": {
-          "label": "Tempban {PLAYER}",
-          "prompt": "When to unban {PLAYER}? (UTC time)",
-          "success": "{PLAYER} has been tempbanned."
+          "label": "Vorübergehend {PLAYER} bannen?",
+          "prompt": "Wann soll {PLAYER} entbannt werden? (UTC time)",
+          "success": "{PLAYER} wurde vorübergehend gebannt."
         },
         "tempmute": {
-          "label": "Tempmute {PLAYER}",
-          "prompt": "When to unmute {PLAYER}? (UTC time)",
-          "success": "{PLAYER} has been tempmuted."
+          "label": "Vorübergehend {PLAYER} stummschalten",
+          "prompt": "Wann soll {PLAYER} unmuted werden? (UTC time)",
+          "success": "{PLAYER} wurde vorübergehend stummgeschaltet."
         }
       }
     },
@@ -912,24 +912,24 @@
       "template": "TIPP: {CONTENT}",
       "tips": {
         "backupReminder": "Es wird empfohlen regelmäßig deinen Save runterzuladen, damit du lokal deinen Save als Backup bereit hast. Somit verlierst du keinen Fortschritt, auch wenn dein Browser Cache geleert wurde.",
-        "menuTheme": "Namensfarbe und Spielerlisten-Theme basieren auf deine in-game Menü Einstellungen.",
+        "menuTheme": "Namensfarbe und Spielerlisten-Stil basieren auf deinen in-game Menü-Einstellungen.",
         "playersInMap": "Du kannst zwischen der Anzahl der Spieler die online sind und die die in deinem aktuellem Standort sind wechseln, indem du auf das Label clickst.",
-        "markdownSupport": "Du kannst Chat Formatierung benutzen, indem du deinen Text mit Zeichen spezifischen umgibst. Dazu gehören: **fett** (\\*\\*Text\\*\\*), *kursiv* (\\*Text\\*, \\_Text\\_), __unterstrichen__ (\\_\\Text\\_\\_), ~~durchgestrichen~~ (\\~\\~Text\\~\\~), und ||Spoiler|| (\\|\\|Text\\|\\|).",
+        "markdownSupport": "Du kannst Chat Formatierung benutzen, indem du deinen Text mit besonderen Zeichen umgibst. Dazu gehören: **fett** (\\*\\*Text\\*\\*), *kursiv* (\\*Text\\*, \\_Text\\_), __unterstrichen__ (\\_\\Text\\_\\_), ~~durchgestrichen~~ (\\~\\~Text\\~\\~), und ||Spoiler|| (\\|\\|Text\\|\\|).",
         "tabToChat": "Wenn du auf PC spielst, kannst du mit Tab zwischen dem Spiel und der Chateingabe wechseln. Dieses Feature kann unter 'Tab zum chatten benutzen' in den Chat Einstellungen geändert werden.",
         "chatTabNotifications": "In jedem Chat Tab außer 'Alle', falls eine neue Nachricht in einen anderen Tab einkommt, wird das Label dazu fett markiert, damit du es mitbekommst.",
-        "clearChat": "Wenn du auf den 'Chat leeren' Button drückst im oberen rechten Bereich der Chatbox und du nicht im 'Alle' Tab bist, werden nur Nachrichten für den angewählten Tab entfernt.",
+        "clearChat": "Wenn du auf den 'Chat leeren' Knopf drückst, im oberen rechten Bereich der Chatbox, und du nicht im 'Alle' Tab bist, werden nur Nachrichten für den ausgewählten Tab entfernt.",
         "chatHistoryLimit": "Wenn dein Chatverlauf zu lang wird, kann es zu Performanceproblemen kommen. In den Chat Einstellungen kannst du dem Verlauf ein Limit geben um diese Probleme zu vermeiden, ohne manuell den Verlauf zu leeren.",
         "parties": "Gruppen sind ein guter Weg, um mit anderen Leuten auf Abenteuer zu gehen. Du kannst den Standort deiner Gruppenmitglieder sehen und mit ihnen in einem privaten Chat reden.",
         "immersionMode": "Wenn du lieber ein immersives statt soziales Erlebnis haben willst, probier den Immersionsmodus aus. Er deaktiviert den globalen Chat, Spielerlisten und Spieleranzahl, somit ist es aufregender auf andere Spieler im Spiel zu treffen.",
-        "friendsMenu": "Mit Rechtsklick auf PC oder Touch-Screen auf das Spielericon außerhalb der Rankings gedrückt halten, kommt eine Dialogbox auf, welche es dir ermöglicht den Spieler zu befreunden, erwähnen oder zu blockieren.",
-        "easySettingsMenu": "Wenn du auf PC spielst, kannst du F1 während dem Spiel drücken um die Einstellungen zu öffnen. Hier kannst du deine Steuerung und Präferenzen ändern.",
-        "floatingControls": "Wenn du mobil spielst und dir die Standardsteuerung nicht gefällt, probier die Floating-Steuerungstypen in den Einstellungen.",
-        "recentBadges": "Aus Versehen eine Abzeichensbenachrichtigung verworfen? Du kannst freigeschaltete Abzeichen der jetzigen Session ansehen, indem du nach 'Zuletzt Freigeschaltet' in deiner Abzeichensgalerie sortierst",
-        "desktopHotkeys": "Wenn du auf PC spielst kannst du mit ALT+Enter in den Vollbildmodus gehen, mit F7 Screenshoits machen und mit T die in-game Chateingabe öffnen.",
-        "badgeControls": "In der Abzeichnungsgallerie, kannst du Abzeichnungen drag and droppen um sie zu organisieren, oder mehrere Abzeichen auf einmal entfernen im Entfernungsmodus.",
+        "friendsMenu": "Mit Rechtsklick auf PC oder den Spielericon außerhalb der Ranglisten gedrückt halten auf mobilen Geräten, kommt eine Dialogbox auf, welche es dir ermöglicht den Spieler zu befreunden, erwähnen oder zu blockieren.",
+        "easySettingsMenu": "Wenn du auf einem PC spielst, kannst du F1 während dem Spiel drücken um die Einstellungen zu öffnen. Hier kannst du deine Steuerung und andere Einstellungen ändern.",
+        "floatingControls": "Wenn du mobil spielst und dir die Standardsteuerung nicht gefällt, probier die schwebenden Steuerungstypen in den Einstellungen.",
+        "recentBadges": "Aus Versehen eine Abzeichensbenachrichtigung verworfen? Du kannst freigeschaltete Abzeichen der jetzigen Session ansehen, indem du nach 'Zuletzt Freigeschaltet' bei den Abzeichen sortierst.",
+        "desktopHotkeys": "Wenn du auf einem PC spielst kannst du mit ALT+Enter in den Vollbildmodus gehen, mit F7 Screenshits machen und mit T die in-game Chateingabe öffnen.",
+        "badgeControls": "In der Abzeichengalerie, kannst du Abzeichen organisieren, oder mehrere Abzeichen auf einmal entfernen im Entfernungsmodus.",
         "cacheSettings": "Probleme einen Ort komplett zu erkunden oder veraltete Karten? Im Cache Menü kannst du relevante Caches leeren und die neusten Daten runterladen.",
         "openSource": "YNOproject ist ein Open-Source-Projekt und das Repository ist unter https://github.com/ynoproject/ aufzufinden",
-        "useYnoEmoji": "When you type a colon (:) in the chat field, an YNO emoji palette will appear. You can select and click an emoji from there to input it into the chat field in the format :emojiName:."
+        "useYnoEmoji": "wenn du einen Doppelpunkt (:) in das Chat-Feld eingibst, wird eine YNO Emoji-Palette erscheinen. Von da kannst du auf einen Emoji klicken um ihn in das Chat-Feld im Format :emojiName: einzugeben."
       }
     },
     "save": {
@@ -966,7 +966,7 @@
         "passwordUpdated": "Dein Password wurde erfolgreich aktualisiert."
       },
       "players": {
-        "playerBlocked": "{PLAYER} wurde blocked.",
+        "playerBlocked": "{PLAYER} wurde blockiert.",
         "playerUnblocked": "{PLAYER} wurde unblocked."
       },
       "friends": {
@@ -1010,12 +1010,12 @@
         "saveUploaded": "Save an Stelle {SLOT} wurde hochgeladen.",
         "saveDownloading": "Akualisiere Save an Stelle {SLOT}...",
         "saveDownloaded": "Save an Stelle {SLOT} wurde erfolgreich aktualisiert.",
-        "saveUpToDate": "Save ist up to date.",
-        "saveCleared": "Save-Sync Datem wurden geleert. Dies beeinflusst existierende Saves auf deinen Geräten nicht.",
+        "saveUpToDate": "Save ist auf dem neusten Stand.",
+        "saveCleared": "Save-Sync Daten wurden geleert. Dies beeinflusst existierende Saves auf deinen Geräten nicht.",
         "saveReminder": "Vergiss nicht oft zu speichern und deine Saves lokal als Backup herunterzuladen, um keinen Fortschritt zu verlieren."
       },
       "timeTrials": {
-        "timeTrialsComplete": "Goal! {CATEGORY} completed in {TIME}."
+        "timeTrialsComplete": "Yippee! {CATEGORY} in {TIME} erreicht."
       }
     },
     "events": {
@@ -1025,7 +1025,7 @@
       "periodEnds": "Endet {DATE}",
       "current": "Aktuell",
       "shortcut": "Ist über eine freischaltbare Abkürzung erreichbar.",
-      "toggleTracked": "Standort-Tracking togglen",
+      "toggleTracked": "Standort-Tracking einschalten",
       "availableUntilDate": "Verfügbar bis\n{DATE}",
       "types": {
         "0": "Täglich",
@@ -1071,14 +1071,14 @@
       }
     },
     "badgeGallery": {
-      "label": "{PLAYER}'s Abzeichnungsgallerie",
+      "label": "{PLAYER}'s Abzeichengalerie",
       "loading": "Lädt...",
       "bp": "{BP} AP",
       "count": "{COUNT} Abzeichen",
-      "empty": "Badge gallery not set"
+      "empty": "Abzeichengalerie nicht verfügbar"
     },
     "badgePreset": {
-      "empty": "Dieser Prest ist leer."
+      "empty": "Dieser Preset ist leer."
     },
     "rankings": {
       "categories": {
@@ -1118,13 +1118,13 @@
           "value": "{NUMBER}"
         },
         "timeTrial": {
-          "label": "Zeitkämpfe",
+          "label": "Zeitrennen",
           "valueLabel": "Rennzeit",
           "value": "{MINUTES}:{SECONDS}"
         },
         "minigame": {
-          "label": "Minigames",
-          "valueLabel": "Score",
+          "label": "Minispiele",
+          "valueLabel": "Punktzahl",
           "value": "{NUMBER}"
         }
       },
@@ -1132,8 +1132,8 @@
         "2": "Alle Effekte",
         "all": "Alle",
         "nasu": "NASU",
-        "rby": "Rot Blau Gelb (Mini Game B)",
-        "rby_ex": "Rot Blau Gelb (Mini Game B) - EX Version",
+        "rby": "Red Blue Yellow (Mini Game B)",
+        "rby_ex": "Red Blue Yellow (Mini Game B) - EX Version",
         "fuji_ex": "FUJI EX",
         "hozo": "HOZO",
         "cartoonboy": "Cartoon Boy",
@@ -1154,12 +1154,12 @@
       }
     },
     "screenshots": {
-      "playerScreenshot": "{USER}'s Screenshot",
+      "playerScreenshot": "{USER}'s Screenshots",
       "limit": "{COUNT}/{LIMIT} Slots benutzt",
       "public": {
         "tooltip": {
           "on": "Veröffentlichen",
-          "off": "Private machen"
+          "off": "Privat machen"
         }
       },
       "spoiler": {
@@ -1171,8 +1171,8 @@
       },
       "like": {
         "tooltip": {
-          "on": "Liken",
-          "off": "Unliken"
+          "on": "Like hinzufügen",
+          "off": "Like entfernen"
         }
       },
       "delete": {
@@ -1182,7 +1182,7 @@
     },
     "schedules": {
       "organizer": "Organisiert von&nbsp;{NAME}",
-      "invalidPlatformLink": "Plattform muss eine valide URL haben",
+      "invalidPlatformLink": "Plattform muss eine gültige URL haben",
       "confirmCancel": "Willst du wirklich dieses Event absagen?",
       "wrongEditGame": "Kann nicht außerhalb von {GAME} geändert werden",
       "platforms": {
@@ -1194,14 +1194,14 @@
         "bilibili": "Bilibili"
       },
       "intervals": {
-        "perDay": "Every day",
-        "days": "Every {INTERVAL} days",
-        "perWeek": "Every {WEEKDAY}",
-        "weeks": "Every {INTERVAL} weeks",
-        "perMonth": "Every month",
-        "months": "Every {INTERVAL} months",
-        "perYear": "Every year",
-        "years": "Every {INTERVAL} years"
+        "perDay": "Jeden Tag",
+        "days": "Alle {INTERVAL} Tage",
+        "perWeek": "Jeden {WEEKDAY}",
+        "weeks": "Alle {INTERVAL} Wochen",
+        "perMonth": "Jeden Monat",
+        "months": "Alle {INTERVAL} Monate",
+        "perYear": "Jedes Jahr",
+        "years": "Alle {INTERVAL} Jahre"
       }
     },
     "2kki": {
@@ -1223,19 +1223,19 @@
           "playerPrompt": "Gebe den Accountnamen des bezüglichen Users ein",
           "namePrompt": "Geben den neuen Benutzernamen für {PLAYER} ein",
           "success": "Benutzername für {PLAYER} wurde auf {NAME} geändert",
-          "error": "Fehler beim ändern des Benutzernamens; der Name ist bereits in benutzung"
+          "error": "Fehler beim ändern des Benutzernamens; der Name ist bereits in Benutzung"
         },
         "ban": {
           "label": "Spieler bannen",
           "playerPrompt": "Gebe den Accountnamen des zu bannenden Users ein"
         },
         "unban": {
-          "label": "Spieler unbannen",
-          "playerPrompt": "Gebe den Accountnamen des Users ein der unbanned werden soll"
+          "label": "Spieler entbannen",
+          "playerPrompt": "Gebe den Accountnamen des Users ein der entbannt werden soll"
         },
         "mute": {
-          "label": "Spieler muten",
-          "playerPrompt": "Gebe den Accountnamen des zu mutenden Users ein"
+          "label": "Spieler stummschalten",
+          "playerPrompt": "Gebe den Accountnamen des zu stummschaltenden Users ein"
         },
         "unmute": {
           "label": "Spieler unmuten",
@@ -1250,14 +1250,14 @@
           "playerPrompt": "Gebe den Accountnamen des Users ein, dem das Abzeichen widerrufen werden soll"
         },
         "tempban": {
-          "label": "Tempban a Player",
-          "playerPrompt": "Enter the name of the account to tempban",
-          "timePrompt": "Enter the datetime when the ban expires (UTC time)"
+          "label": "Spieler vorübergehend bannen",
+          "playerPrompt": "Gebe den Accountnamen des Spielers ein, der vorübergehend gebannt werden soll",
+          "timePrompt": "Wann soll der Bann verfallen? (UTC time)"
         },
         "tempmute": {
-          "label": "Tempmute a Player",
-          "playerPrompt": "Enter the name of the account to tempmute",
-          "timePrompt": "Enter the datetime when the mute expires (UTC time)"
+          "label": "Spieler vorübergehend stummschalten",
+          "playerPrompt": "Gebe den Accountnamen des Spielers ein, der vorübergehend stummgeschaltet werden soll",
+          "timePrompt": "Wann soll die Stummschaltung verfallen (UTC time)"
         }
       }
     }
