@@ -70,6 +70,7 @@ const cdnUrl = `https://cdn.${hostBase}`;
 const ugcUrl = `https://ugc.${hostBase}`;
 const rankUrl = `https://rank.${hostBase}`
 const apiUrl = `${serverUrl}/api`;
+const apiUrlSec = `https://${serverUrlBase}/secure`;
 const adminApiUrl = `${serverUrl}/admin`;
 const ynomojiUrlPrefix = 'images/ynomoji/';
 
@@ -245,6 +246,10 @@ function fetchNewest(path, important, req) {
 
 function apiFetch(path, isAdmin) {
   return fetch(`${isAdmin ? adminApiUrl : apiUrl}/${path}`, { credentials: "include" });
+}
+
+function apiFetchSec(path, options = {}) {
+  return fetch(`${apiUrlSec}/${path}`, { credentials: "include", ...options })
 }
 
 function apiPost(path, data, contentType) {
