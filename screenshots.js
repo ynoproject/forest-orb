@@ -73,7 +73,7 @@ function setScreenshotResolution(value, isInit) {
   globalConfig.screenshotResolution = value;
   if (!isInit)
     updateConfig(globalConfig, true);
-  
+
   const screenshotResolutionElement = document.getElementById('screenshotResolution');
   if (screenshotResolutionElement)
     screenshotResolutionElement.value = value;
@@ -82,7 +82,7 @@ function setScreenshotResolution(value, isInit) {
 function initScreenshotControls() {
   const autoDownloadScreenshotsButton = document.getElementById('autoDownloadScreenshotsButton');
   if (autoDownloadScreenshotsButton) {
-    autoDownloadScreenshotsButton.onclick = function() {
+    autoDownloadScreenshotsButton.onclick = function () {
       this.classList.toggle('toggled');
       const toggled = this.classList.contains('toggled');
       globalConfig.autoDownloadScreenshots = toggled;
@@ -92,7 +92,7 @@ function initScreenshotControls() {
 
   const screenshotResolutionElement = document.getElementById('screenshotResolution');
   if (screenshotResolutionElement) {
-    screenshotResolutionElement.addEventListener('change', function() {
+    screenshotResolutionElement.addEventListener('change', function () {
       const value = this.value;
       if (value && value !== lastAppliedScreenshotResolution) {
         setScreenshotResolution(value);
@@ -118,7 +118,7 @@ function initScreenshotControls() {
 
   const communityScreenshotsGameSelect = document.getElementById('communityScreenshotsGame');
 
-  apiFetch('screenshot?command=getScreenshotGames').then(response => {
+  apiFetchSec("screenshots/games").then(response => {
     if (!response.ok)
       throw new Error(response.statusText);
     return response.json();
@@ -132,15 +132,15 @@ function initScreenshotControls() {
     }
   });
 
-  communityScreenshotsGameSelect.onchange = function() {
+  communityScreenshotsGameSelect.onchange = function () {
     communityScreenshotsGame = this.value;
     initScreenshotsModal(true);
   };
-  document.getElementById('communityScreenshotsSortOrder').onchange = function() {
+  document.getElementById('communityScreenshotsSortOrder').onchange = function () {
     communityScreenshotsSortOrder = this.value;
     initScreenshotsModal(true);
   };
-  document.getElementById('communityScreenshotsInterval').onchange = function() {
+  document.getElementById('communityScreenshotsInterval').onchange = function () {
     communityScreenshotsInterval = this.value;
     initScreenshotsModal(true);
   };
@@ -297,7 +297,7 @@ async function downloadScreenshot(url, date, screenshotData, resized) {
 
 function takeScreenshot() {
   // Use requestAnimationFrame to wait for the next repaint
-  requestAnimationFrame(function() {
+  requestAnimationFrame(function () {
     const screenshotCanvas = document.createElement('canvas');
     const screenshotContext = screenshotCanvas.getContext('2d');
 
@@ -335,9 +335,12 @@ function takeScreenshot() {
   });
 }
 
-function uploadScreenshot(url, mapId, mapX, mapY, temp) {
+function uploadScreenshot(url, mapId, mapX, mapY, temp = false) {
   return new Promise(resolve => {
-    apiPost(`screenshot?command=upload&mapId=${mapId}&mapX=${mapX}&mapY=${mapY}&temp=${temp ? 1 : 0}`, getScreenshotBinary(url), 'application/png')
+    apiFetchSec(
+      `screenshots/?game=${ynoGameId}&mapId=${mapId}&mapX=${mapX}&mapY=${mapY}&temp=${temp}`,
+      { method: "post", body: getScreenshotBinary(url), headers: { "content-type": 'application/png' } }
+    )
       .then(response => {
         if (!response.ok)
           throw new Error(response.statusText);
@@ -548,7 +551,7 @@ function initScreenshotsModal(isCommunity) {
 
   if (isCommunity) {
     const getFeedQuery = (offset, limit, offsetId) => {
-      let query = `screenshot?command=getScreenshotFeed&offset=${offset}&limit=${limit}`;
+      let query = `screenshots/?offset=${offset}&limit=${limit}`;
       if (offsetId)
         query += `&offsetId=${offsetId}`;
       if (communityScreenshotsGame)
@@ -586,7 +589,7 @@ function initScreenshotsModal(isCommunity) {
         offset += chunkSize + limitOffset;
         if (limitOffset)
           limitOffset = 0;
-        apiFetch(query).then(response => {
+        apiFetchSec(query).then(response => {
           if (!response.ok)
             throw new Error(response.statusText);
           return response.json();
@@ -611,7 +614,7 @@ function initScreenshotsModal(isCommunity) {
     communityScreenshotsScrollTimer = setInterval(() => {
       if (!offsetId)
         return;
-      apiFetch(getFeedQuery(0, 1)).then(response => {
+      apiFetchSec(getFeedQuery(0, 1)).then(response => {
         if (!response.ok)
           throw new Error(response.statusText);
         return response.json();
@@ -640,7 +643,7 @@ function initScreenshotsModal(isCommunity) {
       });
     }, 30000);
   } else {
-    apiFetch('screenshot?command=getPlayerScreenshots').then(response => {
+    apiFetchSec('screenshots/mine/').then(response => {
       if (!response.ok)
         throw new Error(response.statusText);
       return response.json();
@@ -663,9 +666,9 @@ function getScreenshotControls(isCommunity, screenshot, deleteCallback) {
     publicButton.classList.add('iconButton', 'toggleButton', 'altToggleButton', 'publicToggle');
     if (screenshot.public)
       publicButton.classList.add('toggled');
-    publicButton.onclick = function() {
+    publicButton.onclick = function () {
       const toggled = !this.classList.contains('toggled');
-      apiFetch(`screenshot?command=setPublic&id=${screenshot.id}&value=${toggled ? 1 : 0}`).then(response => {
+      apiFetchSec(`screenshots/${screenshot.id}?public=${toggled}`, { method: "PATCH" }).then(response => {
         if (!response.ok)
           throw new Error(response.statusText);
         screenshot.public = toggled;
@@ -687,9 +690,9 @@ function getScreenshotControls(isCommunity, screenshot, deleteCallback) {
   likeButton.classList.add('iconButton', 'toggleButton', 'altToggleButton');
   if (screenshot.liked)
     likeButton.classList.add('toggled', 'fillIcon');
-  likeButton.onclick = function() {
+  likeButton.onclick = function () {
     const toggled = !this.classList.contains('toggled');
-    apiFetch(`screenshot?command=setLike&id=${screenshot.id}&value=${toggled ? 1 : 0}`).then(response => {
+    apiFetchSec(`screenshots/${screenshot.id}/likes`, { method: toggled ? "PUT" : "DELETE" }).then(response => {
       if (!response.ok)
         throw new Error(response.statusText);
       screenshot.liked = toggled;
@@ -718,9 +721,9 @@ function getScreenshotControls(isCommunity, screenshot, deleteCallback) {
     spoilerButton.classList.add('iconButton', 'offToggleButton', 'spoilerToggle');
     if (screenshot.spoiler)
       spoilerButton.classList.add('toggled');
-    spoilerButton.onclick = function() {
+    spoilerButton.onclick = function () {
       const toggled = !this.classList.contains('toggled');
-      apiFetch(`screenshot?command=setSpoiler&id=${screenshot.id}&value=${toggled ? 1 : 0}`).then(response => {
+      apiFetchSec(`screenshots/${screenshot.id}?spoiler=${toggled}`, { method: "PATCH" }).then(response => {
         if (!response.ok)
           throw new Error(response.statusText);
         screenshot.spoiler = toggled;
@@ -746,11 +749,7 @@ function getScreenshotControls(isCommunity, screenshot, deleteCallback) {
     deleteButton.classList.add('iconButton');
     deleteButton.onclick = () => {
       showConfirmModal(localizedMessages.screenshots.delete.confirm, () => {
-        let query = `screenshot?command=delete&id=${screenshot.id}`;
-        if (isCommunity && screenshot.owner.uuid !== playerData.uuid)
-          query += `&uuid=${screenshot.owner.uuid}`;
-
-        apiFetch(query).then(response => {
+        apiFetchSec(`screenshots/${screenshot.id}`, { method: "DELETE" }).then(response => {
           if (!response.ok)
             throw new Error(response.statusText);
           if (deleteCallback)
