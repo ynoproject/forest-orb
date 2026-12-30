@@ -2381,16 +2381,21 @@ html[dir="rtl"] #chatBorder {
   border-image: var(--border-image-url) 8 repeat !important;
 }
 
-.modalContent.itemContainer .badgeItem.locked > .badgeContainer > div:first-child {
+.modalContent.itemContainer .badgeItem.locked:not(.archived) > .badgeContainer > div:first-child {
   border-image-source: var(--modal-border-image-url) !important;
 }
 
-.itemContainer .badgeItem.locked > .badgeContainer > div:first-child {
+.itemContainer .badgeItem.locked:not(.archived) > .badgeContainer > div:first-child {
   border: none !important;
   margin: 12px 12px 8px 12px;
 }
 
-.itemContainer .badgeItem.locked > .badgeContainer > .badge:first-child {
+/* Use the red Yume Nikki frame for badges earned before the game was retired. */
+#badgesModal .badgeItem.archived:not(.locked) > .badgeContainer > .badge {
+  border-image-source: url('images/ui/yume/0000000000011/border.png') !important;
+}
+
+.itemContainer .badgeItem.locked:not(.archived) > .badgeContainer > .badge:first-child {
   opacity: 0.325;
   filter: grayscale(1);
 }

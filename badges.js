@@ -170,6 +170,16 @@ function initBadgeControls() {
 
   /** @type {Record<string, Record<string, HTMLDivElement[]>>?} */
   let gameBadges;
+
+  // The combined list only includes Yume Nikki badges the player owns.
+  function appendAllBadges() {
+    for (const game in gameBadges)
+      for (const group in gameBadges[game]) {
+        const items = gameBadges[game][group];
+        badgeModalContent.append(...(game === 'yume' ? items.filter(item => !item.classList.contains('locked')) : items));
+      }
+  }
+
   let badgeCompareFunc;
   let didUpdateBadgeModal;
   let lastLang;
@@ -317,9 +327,7 @@ function initBadgeControls() {
           for (const cls of nullBadge.classList)
             if (cls.startsWith('theme_'))
               nullBadge.classList.remove(cls);
-          for (const game in gameBadges)
-            for (const category in gameBadges[game])
-              badgeModalContent.append(...gameBadges[game][category]);
+          appendAllBadges();
           badgeTabGame = 'all';
           badgeTabGroup = null;
         });
@@ -460,7 +468,7 @@ function initBadgeControls() {
     didUpdateBadgeModal = async (prom) => {
       await prom;
       let activeTab;
-      if (activeTab = tabs.find(tab => tab.classList.contains('active'))) {
+      if (activeTab = tabs.find(tab => (tab.dataset.game || 'all') === badgeTabGame)) {
         badgeTabGame = null; // temporarily set to null to populate subtabs
         activeTab.click();
         await updateBadgeVisibility();
@@ -485,9 +493,7 @@ function initBadgeControls() {
         for (let idx = 0; idx < cacheIndexes.length; idx++)
           badgeFilterCache[cacheIndexes[idx]].el.style.order = idx;
         if (!badgeModalContent.childElementCount)
-          for (const game in gameBadges)
-            for (const group in gameBadges[game])
-              badgeModalContent.append(...gameBadges[game][group]);
+          appendAllBadges();
       });
       await didUpdateBadgeModal?.(task);
     }, 0);
@@ -874,6 +880,9 @@ async function viewBadgeInModal(badgeId, badgeGame) {
   Array.from(badgeSearch.parentElement.querySelectorAll('svg.searchIcon')).map(i => i.classList.toggle('hidden', i.dataset.kind !== 'name'));
   openModal('badgesModal');
   addLoader(document.getElementById('badgesModal'), true);
+  // Unowned Yume Nikki badges aren't in All. Select the archive before restoring the tabs.
+  if (badgeGame === 'yume' && !findBadge(badgeId)?.unlocked)
+    badgeTabGame = badgeGame;
   await fetchAndUpdateBadgeModalBadges(undefined, undefined, 'name');
   const activeBadgeTab = document.getElementById('badgeGameTabs').querySelector('.badgeGameTab.active');
   if (activeBadgeTab) {
@@ -1088,6 +1097,7 @@ function getBadgeUrl(badge, staticOnly) {
 */
 function getBadgeItem(badge, includeTooltip, emptyIcon, lockedIcon, scaled, filterable, parsedSystemName, lazy) {
   const badgeId = badge.badgeId;
+  const isArchived = badge.game === 'yume';
 
   const item = document.createElement('div');
   item.classList.add('badgeItem', 'item', 'unselectable');
@@ -1116,16 +1126,18 @@ function getBadgeItem(badge, includeTooltip, emptyIcon, lockedIcon, scaled, filt
 
   const badgeContainer = document.createElement('div');
   badgeContainer.classList.add('badgeContainer');
-  if (badge.hidden && badge.unlocked)
+  if (badge.hidden && (badge.unlocked || isArchived))
     badgeContainer.classList.add('special');
 
   const badgeEl = (badge.unlocked || !badge.secret) && badgeId !== 'null' ? document.createElement('div') : null;
-  const badgeUrl = badgeEl ? getBadgeUrl(badge, !badge.unlocked) : null;
+  const badgeUrl = badgeEl ? getBadgeUrl(badge, !badge.unlocked && !isArchived) : null;
 
   let setBadgeBackgroundImage;
   let assignTooltip;
 
   if (badgeEl) {
+    if (isArchived)
+      item.classList.add('archived');
     badgeEl.classList.add('badge');
     if (scaled)
       badgeEl.classList.add('scaledBadge');
@@ -1171,7 +1183,7 @@ function getBadgeItem(badge, includeTooltip, emptyIcon, lockedIcon, scaled, filt
     badgeContainer.appendChild(badgeEl);
     if (!badge.unlocked) {
       item.classList.add('locked', 'disabled');
-      if (lockedIcon)
+      if (lockedIcon && !isArchived)
         badgeContainer.appendChild(getSvgIcon('locked', true));
     }
   } else if (badgeId !== 'null') {
